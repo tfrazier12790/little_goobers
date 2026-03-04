@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdcee924c335f4d40b498334d9682585, type: 3}
+  m_Name: EyeMonsterSO
+  m_EditorClassIdentifier: 
+  monsterID: 2
+  monsterName: FlyingEye
+  startingGuts: 1
+  startingSmarts: 1
+  startingPluck: 2
+  primaryStat: Pluck
+  secondaryStat: Smarts
+  sprites:
+  - {fileID: 49417335881396728, guid: b5816aeb6435854429b004788c8cc0dc, type: 3}
+  - {fileID: 4041264543391295679, guid: b5816aeb6435854429b004788c8cc0dc, type: 3}
+  happySprites:
+  - {fileID: 5399526322897337148, guid: b5816aeb6435854429b004788c8cc0dc, type: 3}
+  - {fileID: 2081685935062547032, guid: b5816aeb6435854429b004788c8cc0dc, type: 3}

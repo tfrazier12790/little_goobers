@@ -1,0 +1,4 @@
+repository "LittleMonsterGame/LittleMonsterGame@2473920999262@cloud"
+  path "/"
+    br "/main"
+    co "/main"

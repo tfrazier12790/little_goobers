@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a13d563dd538fda49ba860c92ddab3d9, type: 3}
+  m_Name: EyeEnemyLv1
+  m_EditorClassIdentifier: 
+  sprites:
+  - {fileID: 49417335881396728, guid: b5816aeb6435854429b004788c8cc0dc, type: 3}
+  - {fileID: 4041264543391295679, guid: b5816aeb6435854429b004788c8cc0dc, type: 3}
+  guts: 1
+  smarts: 1
+  pluck: 2
+  experience: 10
+  rocksChance: 0.1
+  paperChance: 0.15
+  scissorsChance: 0.75

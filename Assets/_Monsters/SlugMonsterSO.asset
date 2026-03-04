@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdcee924c335f4d40b498334d9682585, type: 3}
+  m_Name: SlugMonsterSO
+  m_EditorClassIdentifier: 
+  monsterID: 3
+  monsterName: Slug
+  startingGuts: 2
+  startingSmarts: 1
+  startingPluck: 1
+  primaryStat: Guts
+  secondaryStat: Pluck
+  sprites:
+  - {fileID: -1171173887, guid: 9488142a15c0f834da7b3258c6945b17, type: 3}
+  - {fileID: -710551953, guid: 9488142a15c0f834da7b3258c6945b17, type: 3}
+  happySprites:
+  - {fileID: -1064214436, guid: 9488142a15c0f834da7b3258c6945b17, type: 3}
+  - {fileID: 430387733, guid: 9488142a15c0f834da7b3258c6945b17, type: 3}
